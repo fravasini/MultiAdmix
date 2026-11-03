@@ -1,0 +1,4 @@
+export(read_stru, read_str, drop_unplaced, locus_blocks, subset_loci, subset_pops)
+export(D_str, f4_str, f3_str, f4ratio_str, wjack)
+S3method(print, acounts)
+importFrom(stats, setNames, pnorm, pt)

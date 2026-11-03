@@ -1,0 +1,10 @@
+Package: MultiAdmix
+Title: f-Statistics for Multi-Allelic Markers
+Version: 0.1.0
+Authors@R: person("Francesco", "Ravasini", email = "fravasini01@gmail.com", role = c("aut", "cre"))
+Description: D, f4, f3 and f4-ratio statistics for loci with any number of
+    alleles, such as microsatellites, with the weighted block jackknife of
+    ADMIXTOOLS.
+License: GPL (>= 3)
+Encoding: UTF-8
+Imports: stats, utils
