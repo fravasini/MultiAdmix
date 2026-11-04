@@ -39,6 +39,23 @@ f4_str(ms, c("Han", "French", "Uygur", "Sindhi"))
 
 where `ms` is the dataset. 
 
-Complete information on how to run different analyses can be found in `/tutorial/tutorial.md`. 
+Complete information on how to run different analyses can be found in `/tutorial/tutorial.md`.
+
+## Useful resources
+
+**Papers about f-statistics:**
+
+Patterson N, Moorjani P, Luo Y, Mallick S, Rohland N, Zhan Y, Genschoreck T, Webster T, Reich D. 2012. Ancient Admixture in Human History. Genetics 192:1065–1093. [10.1534/genetics.112.145037](https://academic.oup.com/genetics/article/192/3/1065/5935193)
+
+Peter BM. 2016. Admixture, Population Structure, and F-Statistics. Genetics 202:1485–1501. [10.1534/genetics.115.183913](https://academic.oup.com/genetics/article/202/4/1485/5930214)
+
+**Tools and databases:**
+
+[ADMIXTOOLS2](https://uqrmaie1.github.io/admixtools/index.html): R package for f-statistics with SNP data.
+
+Human STR public databases available at the [Rosenberg lab website](https://rosenberglab.stanford.edu/diversity.html).
+
+
+
 
 
