@@ -443,8 +443,9 @@ print.acounts <- function(x, ...) {
     stop(sprintf(paste0("the locus file lacks the column%s %s.\n",
                         "  Needed, spelled exactly like this (case sensitive): %s\n",
                         "  Found: %s\n",
-                        "  These are the names of the Rosenberg lab locus files; ",
-                        "pemberton_columns.sh\n  rewrites a locus file with them."),
+                        "  These are the column names of the Pemberton et al. 2013 .loci files.\n",
+                        "  Rename or add the columns in your locus file; the column order does not\n",
+                        "  matter, other columns are ignored, and an unknown value can be written as NA."),
                  if (length(miss) > 1) "s" else "", paste(miss, collapse = ", "),
                  paste(.LOCI_COLS, collapse = ", "), paste(names(li), collapse = ", ")),
          call. = FALSE)
