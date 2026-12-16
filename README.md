@@ -9,6 +9,8 @@ Complete information on how to use this package and hoe to structure the input f
 
 If you're using MultiAdmix please cite the original publication:
 
+[in preparation]
+
 ## Installation
 
 MultiAdmix is an R package with no dependencies outside base R. Install it
